@@ -1,0 +1,18 @@
+.dots-bg {
+  min-height: 100vh;
+  background-color: black;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.4) 2px,
+    transparent 1px
+  );
+  background-size: 140px 140px;
+  animation: starsMove 20s linear infinite;
+}
+@keyframes starsMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 140px 140px;
+  }
+}
